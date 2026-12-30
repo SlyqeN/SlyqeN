@@ -4,9 +4,9 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3200&pause=1100&color=C4A7FF&center=true&vCenter=true&width=640&height=40&lines=%D0%9F%D0%B8%D1%88%D1%83%20%D0%B1%D1%8D%D0%BA%D0%B5%D0%BD%D0%B4%20%D0%BD%D0%B0%20Go%20%D0%B8%20Python;3%20%D0%BA%D1%83%D1%80%D1%81%20%D0%9A%D0%A4%20%D0%9C%D0%93%D0%A2%D0%A3%20%D0%B8%D0%BC.%20%D0%91%D0%B0%D1%83%D0%BC%D0%B0%D0%BD%D0%B0%20(%D0%9A%D0%B0%D0%BB%D1%83%D0%B3%D0%B0);PostgreSQL%20%2F%20Docker%20%2F%20REST%20%2F%20GraphQL%20%2F%20TCP;%D0%9E%D1%82%D0%BA%D1%80%D1%8B%D1%82%20%D0%BA%20%D1%81%D1%82%D0%B0%D0%B6%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B5%20%E2%80%94%20Backend%20Intern" />
-    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3200&pause=1100&color=5B46E8&center=true&vCenter=true&width=640&height=40&lines=%D0%9F%D0%B8%D1%88%D1%83%20%D0%B1%D1%8D%D0%BA%D0%B5%D0%BD%D0%B4%20%D0%BD%D0%B0%20Go%20%D0%B8%20Python;3%20%D0%BA%D1%83%D1%80%D1%81%20%D0%9A%D0%A4%20%D0%9C%D0%93%D0%A2%D0%A3%20%D0%B8%D0%BC.%20%D0%91%D0%B0%D1%83%D0%BC%D0%B0%D0%BD%D0%B0%20(%D0%9A%D0%B0%D0%BB%D1%83%D0%B3%D0%B0);PostgreSQL%20%2F%20Docker%20%2F%20REST%20%2F%20GraphQL%20%2F%20TCP;%D0%9E%D1%82%D0%BA%D1%80%D1%8B%D1%82%20%D0%BA%20%D1%81%D1%82%D0%B0%D0%B6%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B5%20%E2%80%94%20Backend%20Intern" />
-    <img alt="Backend Developer — Go & Python" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3200&pause=1100&color=C4A7FF&center=true&vCenter=true&width=640&height=40&lines=%D0%9F%D0%B8%D1%88%D1%83%20%D0%B1%D1%8D%D0%BA%D0%B5%D0%BD%D0%B4%20%D0%BD%D0%B0%20Go%20%D0%B8%20Python;3%20%D0%BA%D1%83%D1%80%D1%81%20%D0%9A%D0%A4%20%D0%9C%D0%93%D0%A2%D0%A3%20%D0%B8%D0%BC.%20%D0%91%D0%B0%D1%83%D0%BC%D0%B0%D0%BD%D0%B0%20(%D0%9A%D0%B0%D0%BB%D1%83%D0%B3%D0%B0);PostgreSQL%20%2F%20Docker%20%2F%20REST%20%2F%20GraphQL%20%2F%20TCP;%D0%9E%D1%82%D0%BA%D1%80%D1%8B%D1%82%20%D0%BA%20%D1%81%D1%82%D0%B0%D0%B6%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B5%20%E2%80%94%20Backend%20Intern" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3200&pause=1100&color=C4A7FF&center=true&vCenter=true&width=640&height=40&lines=%D0%9F%D0%B8%D1%88%D1%83%20%D0%B1%D1%8D%D0%BA%D0%B5%D0%BD%D0%B4%20%D0%BD%D0%B0%20Go%20%D0%B8%20Python;3%20%D0%BA%D1%83%D1%80%D1%81%20%D0%9A%D0%A4%20%D0%9C%D0%93%D0%A2%D0%A3%20%D0%B8%D0%BC.%20%D0%91%D0%B0%D1%83%D0%BC%D0%B0%D0%BD%D0%B0%20(%D0%9A%D0%B0%D0%BB%D1%83%D0%B3%D0%B0);PostgreSQL%20%2F%20Docker%20%2F%20REST%20%2F%20GraphQL%20%2F%20TCP;%D0%98%D1%89%D1%83%20%D1%81%D1%82%D0%B0%D0%B6%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D1%83%20%D0%BF%D0%BE%20%D0%B1%D1%8D%D0%BA%D0%B5%D0%BD%D0%B4%D1%83%20(Go%20%2F%20Python)" />
+    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3200&pause=1100&color=5B46E8&center=true&vCenter=true&width=640&height=40&lines=%D0%9F%D0%B8%D1%88%D1%83%20%D0%B1%D1%8D%D0%BA%D0%B5%D0%BD%D0%B4%20%D0%BD%D0%B0%20Go%20%D0%B8%20Python;3%20%D0%BA%D1%83%D1%80%D1%81%20%D0%9A%D0%A4%20%D0%9C%D0%93%D0%A2%D0%A3%20%D0%B8%D0%BC.%20%D0%91%D0%B0%D1%83%D0%BC%D0%B0%D0%BD%D0%B0%20(%D0%9A%D0%B0%D0%BB%D1%83%D0%B3%D0%B0);PostgreSQL%20%2F%20Docker%20%2F%20REST%20%2F%20GraphQL%20%2F%20TCP;%D0%98%D1%89%D1%83%20%D1%81%D1%82%D0%B0%D0%B6%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D1%83%20%D0%BF%D0%BE%20%D0%B1%D1%8D%D0%BA%D0%B5%D0%BD%D0%B4%D1%83%20(Go%20%2F%20Python)" />
+    <img alt="Backend Developer — Go & Python" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3200&pause=1100&color=C4A7FF&center=true&vCenter=true&width=640&height=40&lines=%D0%9F%D0%B8%D1%88%D1%83%20%D0%B1%D1%8D%D0%BA%D0%B5%D0%BD%D0%B4%20%D0%BD%D0%B0%20Go%20%D0%B8%20Python;3%20%D0%BA%D1%83%D1%80%D1%81%20%D0%9A%D0%A4%20%D0%9C%D0%93%D0%A2%D0%A3%20%D0%B8%D0%BC.%20%D0%91%D0%B0%D1%83%D0%BC%D0%B0%D0%BD%D0%B0%20(%D0%9A%D0%B0%D0%BB%D1%83%D0%B3%D0%B0);PostgreSQL%20%2F%20Docker%20%2F%20REST%20%2F%20GraphQL%20%2F%20TCP;%D0%98%D1%89%D1%83%20%D1%81%D1%82%D0%B0%D0%B6%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D1%83%20%D0%BF%D0%BE%20%D0%B1%D1%8D%D0%BA%D0%B5%D0%BD%D0%B4%D1%83%20(Go%20%2F%20Python)" />
   </picture>
 </p>
 
@@ -20,9 +20,8 @@
 <h2><img src="https://emojis.slackmojis.com/emojis/images/1588315024/8823/hyperkitty.gif" width="28" alt="" /> Привет, я Иван</h2>
 
 - Учусь на 3-м курсе **КФ МГТУ им. Баумана** в Калуге (программная инженерия).
-- Делаю пет-проекты и учебные сервисы на **Go** и **Python** — от PostgreSQL-транзакций до бинарных TCP-протоколов.
-- Люблю понятную архитектуру, воспроизводимый запуск и честные тесты без лишней мишуры.
-- Сейчас ищу стажировку **Backend Intern (Go / Python)** — написать: [ivankarpov438999@gmail.com](mailto:ivankarpov438999@gmail.com).
+- Пишу пет-проекты на **Go** и **Python**: веб-сервисы на PostgreSQL, REST/GraphQL API и сетевые приложения на TCP-сокетах.
+- Ищу стажировку по бэкенду (Go или Python). Почта: [ivankarpov438999@gmail.com](mailto:ivankarpov438999@gmail.com).
 
 <h2 align="center">Стек технологий</h2>
 
@@ -51,7 +50,7 @@
         <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
         <img src="https://img.shields.io/github/actions/workflow/status/SlyqeN/one-time-secret/ci.yml?branch=main&style=flat-square&label=CI" alt="CI" />
       </p>
-      <p>Одноразовые ссылки на текст и файлы до 2 МиБ. Клиентское шифрование в браузере, защита паролем и гарантированно однократная выдача через транзакцию в PostgreSQL.</p>
+      <p>Одноразовые ссылки на текст и файлы до 2 МиБ. Шифрование в браузере, защита паролем и однократное чтение через транзакцию в PostgreSQL.</p>
       <p>
         <a href="https://github.com/SlyqeN/one-time-secret/blob/main/internal/database/database.go#L562"><code>ConsumeSecret</code> (FOR UPDATE)</a> &nbsp;|&nbsp;
         <a href="https://github.com/SlyqeN/one-time-secret/blob/main/internal/server/handlers.go#L166">HTTP-обработчик</a>
@@ -75,7 +74,7 @@
         <img src="https://img.shields.io/badge/REST%20API-1f6feb?style=flat-square" alt="REST API" />
         <img src="https://img.shields.io/badge/AniList%20GraphQL-E10098?style=flat-square&logo=graphql&logoColor=white" alt="AniList GraphQL" />
       </p>
-      <p>Личный дневник аниме с оценками, прогрессом по сериям и подборкой тайтлов по любимым жанрам и студиям. Внутри — файловое документное хранилище и TTL/LRU-кеш.</p>
+      <p>Личный дневник аниме с оценками, прогрессом по сериям и подборкой тайтлов по любимым жанрам и студиям. Хранит данные в JSON-коллекциях с индексами и TTL/LRU-кешем.</p>
       <p>
         <a href="https://github.com/SlyqeN/shiori/blob/main/shiori/recommender.py#L51">Рекомендации</a> &nbsp;|&nbsp;
         <a href="https://github.com/SlyqeN/shiori/blob/main/shiori/nosql.py#L240">TTL/LRU-кеш</a>
@@ -95,7 +94,7 @@
         <img src="https://img.shields.io/badge/TCP%20Protocol-2EA043?style=flat-square" alt="TCP Protocol" />
         <img src="https://img.shields.io/badge/PySide6-41CD52?style=flat-square&logo=qt&logoColor=white" alt="PySide6" />
       </p>
-      <p>Сеть КПК по мотивам S.T.A.L.K.E.R.: живые сигналы SOS на карте, групповые и личные чаты, передача файлов и встроенный hex-инспектор бинарных кадров с CRC32.</p>
+      <p>Сеть КПК по мотивам S.T.A.L.K.E.R.: карта с SOS-маяками, общий и личный чат, передача файлов и hex-инспектор TCP-кадров с CRC32.</p>
       <p>
         <a href="https://github.com/SlyqeN/stalker-pda-network/blob/main/protocol.py#L384">Разбор TCP-потока</a>
       </p>
