@@ -28,9 +28,9 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=go,py,postgres,docker,cpp,qt,js,git,githubactions&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=go,py,postgres,docker,cpp,qt,js,git,githubactions&theme=light" />
-    <img alt="Go, Python, PostgreSQL, Docker, C++, Qt, JavaScript, Git, GitHub Actions" src="https://skillicons.dev/icons?i=go,py,postgres,docker,cpp,qt,js,git,githubactions&theme=dark" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=go%2Cpy%2Cpostgres%2Cdocker%2Ccpp%2Cqt%2Cjs%2Cgit%2Cgithubactions&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=go%2Cpy%2Cpostgres%2Cdocker%2Ccpp%2Cqt%2Cjs%2Cgit%2Cgithubactions&theme=light" />
+    <img alt="Go, Python, PostgreSQL, Docker, C++, Qt, JavaScript, Git, GitHub Actions" src="https://skillicons.dev/icons?i=go%2Cpy%2Cpostgres%2Cdocker%2Ccpp%2Cqt%2Cjs%2Cgit%2Cgithubactions&theme=dark" />
   </picture>
 </p>
 
@@ -170,8 +170,8 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:18143b,50:5c2e7e,100:d96b8a&height=115&section=footer" />
-    <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:3e2a78,50:8c4a9e,100:f093a8&height=115&section=footer" />
-    <img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&color=0:18143b,50:5c2e7e,100:d96b8a&height=115&section=footer" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:18143b%2C50:5c2e7e%2C100:d96b8a&height=115&section=footer" />
+    <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:3e2a78%2C50:8c4a9e%2C100:f093a8&height=115&section=footer" />
+    <img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&color=0:18143b%2C50:5c2e7e%2C100:d96b8a&height=115&section=footer" />
   </picture>
 </p>
