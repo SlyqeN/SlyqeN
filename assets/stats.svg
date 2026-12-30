@@ -13,7 +13,7 @@
 <path fill="#3b3658" d="M234 29h2v88h-2zM469 29h2v88h-2zM704 29h2v88h-2z"/>
 <g transform="translate(118 14)">
  <g class="symbol" transform="translate(-50 17) scale(1.1)"><path fill="#8663bb" d="M2 5h4V3h5v2h2v2h2v2h2V7h2V5h2V3h5v2h4v11h-2v3h-3v3h-3v3h-3v3h-2v2h-4v-2h-2v-3H8v-3H5v-3H2v-3H0V7h2z"/><path fill="#df98ec" d="M2 5h4V3h5v2h2v2h2v2h2V7h2V5h2V3h5v2h3v10h-3v3h-3v3h-3v3h-3v2h-4v-2h-2v-2H8v-3H5v-3H2z"/><path fill="#ffe3f9" d="M4 8h2V6h5v3H7v4H4z"/><path fill="#c77dcf" d="M26 9h3v6h-3v3h-3v3h-3v3h-3v2h-4v-3h3v-2h3v-3h3v-3h3z"/></g>
- <g class="num" transform="translate(24 49)"><text id="contributions" text-anchor="middle" x="0" y="0" fill="#eaaff6" font-family="ui-monospace, 'Cascadia Mono', Consolas, 'Liberation Mono', monospace" font-size="42" font-weight="700">46</text></g>
+ <g class="num" transform="translate(24 49)"><text id="contributions" text-anchor="middle" x="0" y="0" fill="#eaaff6" font-family="ui-monospace, 'Cascadia Mono', Consolas, 'Liberation Mono', monospace" font-size="42" font-weight="700">47</text></g>
  <text class="caption" text-anchor="middle" x="0" y="93" fill="#e1ddfa" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="20" font-weight="500">Вкладов</text>
  <text class="short" text-anchor="middle" x="0" y="102" fill="#e1ddfa" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="32" font-weight="550">Вклады</text>
 </g>
