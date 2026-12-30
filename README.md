@@ -14,7 +14,7 @@
   <a href="https://t.me/SlyCan_nn"><img src="https://img.shields.io/badge/Telegram-@SlyCan__nn-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram @SlyCan_nn" /></a>
   <a href="mailto:ivankarpov438999@gmail.com"><img src="https://img.shields.io/badge/Email-Gmail-E86588?style=for-the-badge&logo=gmail&logoColor=white" alt="Email ivankarpov438999@gmail.com" /></a>
   <a href="https://github.com/SlyqeN?tab=repositories"><img src="https://img.shields.io/badge/Repos-9-7C5CE6?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" /></a>
-  <img src="https://komarev.com/ghpvc/?username=SlyqeN&label=VIEWS&color=d96b8a&style=for-the-badge" alt="Profile views" />
+  <a href="#статистика-и-активность"><img src="https://komarev.com/ghpvc/?username=SlyqeN&label=VIEWS&color=d96b8a&style=for-the-badge" alt="Profile views" /></a>
 </p>
 
 <h2><img src="https://emojis.slackmojis.com/emojis/images/1588315024/8823/hyperkitty.gif" width="28" alt="" /> Привет, я Иван</h2>
