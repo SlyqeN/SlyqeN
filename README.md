@@ -1,22 +1,25 @@
-<div id = "header" align = "center">
-  <img src = "https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExbmE2Z2Ixazk1M2k2dDU4eTRzcDZib3M5ZndxbHB3bW5lamk4eGVyaCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/yvI7NjX9D8REJMTfQs/giphy.gif" width = "300"/>
-</div>
-<h2> <img src="https://emojis.slackmojis.com/emojis/images/1588315024/8823/hyperkitty.gif?1588315024" width="30" /> Hi, welcome! </h2>
+<p align="center">
+  <img src="./assets/twilight.svg" width="100%" alt="Иван Карпов / SlyqeN · Backend · Go и Python">
+</p>
 
+<p><strong>Иван Карпов</strong> · Ищу стажировку по бэкенду на Go или Python. Учусь на 3-м курсе Калужского филиала МГТУ им. Баумана.</p>
 
----
+<h3><sub><img src="./assets/folder.svg" width="21" alt=""></sub> &nbsp;Проекты</h3>
 
-### :hammer_and_wrench: Languages and Tools :
+<p><a href="https://github.com/SlyqeN/one-time-secret"><img src="./assets/secretik.svg" width="100%" alt="Secretik — одноразовая выдача текста и файлов. Go, PostgreSQL, Docker."></a></p>
+<p><a href="https://github.com/SlyqeN/shiori"><img src="./assets/shiori.svg" width="100%" alt="Shiori — трекер аниме с рекомендациями, собственным хранилищем и TTL/LRU-кешем. Python, REST, GraphQL."></a></p>
+<p><a href="https://github.com/SlyqeN/stalker-pda-network"><img src="./assets/zpda.svg" width="100%" alt="ZPDA — сеть карманных терминалов с общими SOS-маяками и инспектором TCP-кадров. Python, PySide6."></a></p>
 
-<div>
-  <img src="https://github.com/heltonricardo/programming-language-icons/blob/master/svg-files/cpp.svg" title="Cpp" alt="Cpp" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/python/python-original.svg" title="Python" alt="Python" width="40" height="40"/>
-</div>
+<p><strong>В коде:</strong> &nbsp;<a href="https://github.com/SlyqeN/one-time-secret/blob/main/internal/database/database.go#L562">транзакция чтения</a> &nbsp;·&nbsp; <a href="https://github.com/SlyqeN/shiori/blob/main/shiori/nosql.py#L240">кеш с TTL и LRU</a> &nbsp;·&nbsp; <a href="https://github.com/SlyqeN/stalker-pda-network/blob/main/protocol.py#L384">сборка кадра из TCP-потока</a></p>
 
----
+<h3><sub><img src="./assets/code.svg" width="21" alt=""></sub> &nbsp;Языки и инструменты</h3>
 
-###  🔥My stats:
-[![GitHub Streak](https://streak-stats.demolab.com?user=SlyqeN&theme=dark&hide_border=true&border_radius=5&short_numbers=true)](https://git.io/streak-stats)
+<p><img src="./assets/tools.svg" width="100%" alt="Go, Python, PostgreSQL и Docker"></p>
 
-![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=SlyqeN&show_icons=true&theme=transparent)
+<p>Раньше писал десктопные приложения на C++ и Qt: <a href="https://github.com/SlyqeN/StudentBase">StudentBase</a> и <a href="https://github.com/SlyqeN/ToDoList">ToDoList</a>.</p>
 
+<h3><sub><img src="./assets/graph.svg" width="21" alt=""></sub> &nbsp;Активность на GitHub</h3>
+
+<p><a href="https://github.com/SlyqeN?tab=repositories"><img src="./assets/stats.svg" width="100%" alt="Вклады за всё время, открытые репозитории, текущая и самая длинная серии активности в днях"></a></p>
+
+<!-- Original animations: https://media.giphy.com/media/yvI7NjX9D8REJMTfQs/giphy.gif and https://emojis.slackmojis.com/emojis/images/1588315024/8823/hyperkitty.gif -->

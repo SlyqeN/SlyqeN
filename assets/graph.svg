@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 2 23 22" role="img">
+<title>graph</title>
+<rect x="2" y="11" width="5" height="9" rx="0" fill="#895ba8"/><rect x="2" y="9" width="5" height="9" rx="0" fill="#b499ff"/><rect x="9" y="7" width="5" height="13" rx="0" fill="#316eb1"/><rect x="9" y="5" width="5" height="13" rx="0" fill="#78bcff"/><rect x="16" y="3" width="5" height="17" rx="0" fill="#338e8b"/><rect x="16" y="1" width="5" height="17" rx="0" fill="#6adbca"/><path fill="#d0f9f8" d="M2 9h5v2H2zM9 5h5v2H9zM16 1h5v2h-5z"/>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 72" role="img">
+<title>Go · Python · PostgreSQL · Docker</title>
+<defs><linearGradient id="c0" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#18394a"/><stop offset="1" stop-color="#151b34"/></linearGradient>
+<linearGradient id="c1" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#2b2940"/><stop offset="1" stop-color="#1b2036"/></linearGradient>
+<linearGradient id="c2" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#23304c"/><stop offset="1" stop-color="#161d35"/></linearGradient>
+<linearGradient id="c3" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#282450"/><stop offset="1" stop-color="#191932"/></linearGradient></defs>
+<style>
+@media (max-width:630px){.badge{transform:scale(1.38)}.python,.docker{transform:scale(1.28)}.postgres{transform:scale(1.03)}}
+</style>
+<g transform="translate(0 0)">
+ <rect x="1" y="1" width="224" height="70" rx="16" fill="url(#c0)" stroke="#356088" stroke-width="2"/>
+ <g transform="translate(113 36)"><g class="badge go">
+ <g transform="translate(-42.599999999999994 -19) scale(1.19)" ><path fill="#86e4f3" d="M9 4h3V2h9v2h3v2h3V4h3v2h2v5h-2v2h-2v14h-3v3H8v-2H5V13H3v-2H1V6h2V4h3v2h3z"/><path fill="#408ca8" d="M4 7h3v3H4zM26 7h3v3h-3zM6 22h2v4h2v2h13v-2h3v-3h2v5h-3v2H8v-2H5z"/><path fill="#fff7e2" d="M8 8h6v2h2v6h-2v2H8v-2H6v-6h2zM19 8h6v2h2v6h-2v2h-6v-2h-2v-6h2zM14 21h5v5h-5z"/><rect x="11" y="11" width="3" height="4" rx="0" fill="#102847"/><rect x="19" y="11" width="3" height="4" rx="0" fill="#102847"/><rect x="13" y="17" width="7" height="5" rx="0" fill="#ffc397"/><rect x="14" y="17" width="5" height="3" rx="0" fill="#33415d"/></g>
+ <text x="13.400000000000006" y="8" fill="#9bdefb" font-family="ui-monospace, 'Cascadia Mono', Consolas, 'Liberation Mono', monospace" font-size="24" font-weight="700">Go</text>
+ </g></g>
+</g>
+<g transform="translate(238 0)">
+ <rect x="1" y="1" width="224" height="70" rx="16" fill="url(#c1)" stroke="#58485e" stroke-width="2"/>
+ <g transform="translate(113 36)"><g class="badge python">
+ <g transform="translate(-71.8 -19) scale(1.19)" ><path fill="#59a5e5" d="M10 1h11v1h2v2h1v9h-2v2H10v1H8v2H7v5H4v-1H2v-2H1v-9h2V9h13V7H8V4h1V2h1z"/><rect x="11" y="3" width="3" height="3" rx="0" fill="#e1f3ff"/><path fill="#3677bd" d="M1 16h7v2H7v5H4v-1H2v-2H1z"/><path fill="#ffd15f" d="M22 31H11v-1H9v-2H8v-9h2v-2h12v-1h2v-2h1V9h3v1h2v2h1v9h-2v2H16v2h8v3h-1v2h-1z"/><rect x="18" y="26" width="3" height="3" rx="0" fill="#fffcdd"/><path fill="#ffe589" d="M31 16h-7v-2h1V9h3v1h2v2h1z"/></g>
+ <text x="-15.799999999999997" y="8" fill="#ffe2a0" font-family="ui-monospace, 'Cascadia Mono', Consolas, 'Liberation Mono', monospace" font-size="24" font-weight="700">Python</text>
+ </g></g>
+</g>
+<g transform="translate(476 0)">
+ <rect x="1" y="1" width="224" height="70" rx="16" fill="url(#c2)" stroke="#3c567a" stroke-width="2"/>
+ <g transform="translate(113 36)"><g class="badge postgres">
+ <g transform="translate(-101 -19) scale(1.19)" ><path fill="#83b7e5" d="M1 6h2V3h6V2h14v1h6v2h2v12h-2v4h-4v2h-4v6h-2v2h-5v-2h-2v-7H8v2H5v-3H3v-5H1z"/><path fill="#356ba2" d="M3 6h5v2H6v8h2v4H6v-3H4zM10 5h11v2h2v9h-3v3h-2v9h-4V17h-3v-3H9V8h1zM25 5h4v11h-2v3h-3v-2h2V9h-1zM8 19h4v2H8z"/><path fill="#f0edff" d="M11 10h3v2h-3zM20 10h3v2h-3zM17 16h2v6h-2zM11 17H9v2H7v-4h4zM21 19h6v2h-6z"/></g>
+ <text x="-45" y="8" fill="#bcd6ff" font-family="ui-monospace, 'Cascadia Mono', Consolas, 'Liberation Mono', monospace" font-size="24" font-weight="700">PostgreSQL</text>
+ </g></g>
+</g>
+<g transform="translate(714 0)">
+ <rect x="1" y="1" width="224" height="70" rx="16" fill="url(#c3)" stroke="#474076" stroke-width="2"/>
+ <g transform="translate(113 36)"><g class="badge docker">
+ <g transform="translate(-71.8 -19) scale(1.19)" ><path fill="#79bcff" d="M1 16h25v-2h-2v-4h3v2h2v2h3v3h-2v2h-3v3h-2v2h-3v2h-3v2H8v-2H5v-2H3v-3H1zM3 11h4v4H3zM8 11h4v4H8zM13 11h4v4h-4zM18 11h4v4h-4zM8 6h4v4H8zM13 6h4v4h-4zM13 1h4v4h-4z"/><path fill="#548ee1" d="M4 22h20v2h-2v2h-3v2H8v-2H5v-2H4z"/><rect x="6" y="19" width="3" height="2" rx="0" fill="#163763"/></g>
+ <text x="-15.799999999999997" y="8" fill="#b6baff" font-family="ui-monospace, 'Cascadia Mono', Consolas, 'Liberation Mono', monospace" font-size="24" font-weight="700">Docker</text>
+ </g></g>
+</g>
+</svg>
